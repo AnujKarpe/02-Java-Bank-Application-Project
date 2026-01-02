@@ -11,7 +11,7 @@ public class DbConnection {
 		Connection con = null;
 		try {
 			//Step 1 : Load database Driver class.
-		Class.forName("com.mysql.jdbc.Driver");
+		Class.forName("com.mysql.cj.jdbc.Driver");
 		
 		//Step 2 : Establish Database Connection.
 		String url = "jdbc:mysql://localhost:3306/reg35";
